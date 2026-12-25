@@ -1,0 +1,158 @@
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 15mm 12mm 15mm 12mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-family: 'Times New Roman', Times, serif, system-ui !important;
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .sidebar,
+  .dashboard-header,
+  .btn,
+  .no-print,
+  .notification-bell-btn,
+  .notification-dropdown,
+  .portal-nav,
+  .public-header,
+  .quick-fill-bar,
+  .auto-save-pill,
+  .toast,
+  .tabs-nav,
+  .review-modal-backdrop {
+    display: none !important;
+  }
+
+  .dashboard-layout,
+  .dashboard-main,
+  .dashboard-content,
+  .preview-container {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .print-report-sheet {
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border: 1px solid #333333 !important;
+    padding: 16px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    page-break-after: avoid;
+  }
+
+  .print-header {
+    text-align: center;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+  }
+
+  .print-header h1 {
+    font-size: 18pt !important;
+    color: #000000 !important;
+    margin: 0 0 4px 0 !important;
+    text-transform: uppercase;
+    font-weight: 800 !important;
+    letter-spacing: 0.05em;
+  }
+
+  .print-header h2 {
+    font-size: 13pt !important;
+    color: #222222 !important;
+    margin: 0 0 4px 0 !important;
+    font-weight: 600 !important;
+  }
+
+  .print-header p {
+    font-size: 10pt !important;
+    color: #444444 !important;
+    margin: 0 !important;
+  }
+
+  .print-meta-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px 16px !important;
+    margin-bottom: 16px !important;
+    border: 1px solid #cccccc;
+    padding: 10px;
+    background: #fdfdfd !important;
+  }
+
+  .print-meta-item {
+    font-size: 10pt !important;
+    color: #111111 !important;
+  }
+
+  .print-meta-item strong {
+    color: #000000 !important;
+  }
+
+  .print-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin-bottom: 16px !important;
+    font-size: 9.5pt !important;
+    page-break-inside: auto;
+  }
+
+  .print-table th,
+  .print-table td {
+    border: 1px solid #444444 !important;
+    padding: 6px 8px !important;
+    color: #000000 !important;
+    vertical-align: top !important;
+  }
+
+  .print-table th {
+    background-color: #f0f0f0 !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+  }
+
+  .print-table tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+
+  .print-signatures {
+    display: flex !important;
+    justify-content: space-between !important;
+    margin-top: 28px !important;
+    padding-top: 16px !important;
+    page-break-inside: avoid;
+  }
+
+  .print-sig-box {
+    text-align: center !important;
+    width: 200px !important;
+  }
+
+  .print-sig-img {
+    max-height: 55px !important;
+    max-width: 160px !important;
+    display: block !important;
+    margin: 0 auto 6px auto !important;
+  }
+
+  .print-sig-line {
+    border-top: 1px solid #000000 !important;
+    padding-top: 4px !important;
+    font-size: 9.5pt !important;
+    font-weight: 600 !important;
+  }
+}

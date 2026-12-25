@@ -1,0 +1,87 @@
+:root {
+  --color-background: #222E40;
+  --color-secondary-bg: #2F3B4E;
+  --color-sidebar: #17202C;
+  --color-card: #26364D;
+  --color-card-secondary: #35445A;
+  --color-card-elevated: #454F63;
+
+  --bg-main: #222E40;
+  --bg-secondary: #2F3B4E;
+  --sidebar-bg: #17202C;
+  --card-bg: #26364D;
+  --card-secondary: #35445A;
+  --card-elevated: #454F63;
+
+  --color-gold: #CCA97F;
+  --color-gold-light: #E2BD8C;
+  --color-gold-bronze: #967E61;
+  --color-gold-muted: #A88C67;
+
+  --gold: #CCA97F;
+  --gold-light: #E2BD8C;
+  --gold-bronze: #967E61;
+  --gold-muted: #A88C67;
+
+  --color-text-primary: #F1F0EC;
+  --color-text-secondary: #B6C0CE;
+  --color-text-muted: #8E9BAC;
+
+  --text-primary: #F1F0EC;
+  --text-secondary: #B6C0CE;
+  --text-muted: #8E9BAC;
+
+  --color-border: #56657A;
+  --color-border-subtle: #39485D;
+  --border-color: #56657A;
+  --border-subtle: #39485D;
+
+  --color-gold-gradient: linear-gradient(135deg, #E2BD8C 0%, #CCA97F 50%, #967E61 100%);
+  --color-card-gradient: linear-gradient(180deg, #26364D 0%, #1F2C3E 100%);
+
+  --color-danger: #EF5350;
+  --danger: #EF5350;
+  --color-warning: #CCA97F;
+  --warning: #CCA97F;
+  --color-success: #4ADE80;
+  --success: #4ADE80;
+  --info: #60A5FA;
+
+  --shadow-sm: 0 2px 6px rgba(10, 15, 24, 0.4);
+  --shadow-md: 0 6px 16px rgba(10, 15, 24, 0.5);
+  --shadow-lg: 0 12px 28px rgba(10, 15, 24, 0.65);
+  --shadow-xl: 0 20px 40px rgba(10, 15, 24, 0.75);
+  --shadow-gold: 0 4px 16px rgba(204, 169, 127, 0.25);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 14.5px;
+  --text-lg: 17px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 30px;
+
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+}

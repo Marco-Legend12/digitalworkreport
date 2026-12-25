@@ -1,0 +1,6 @@
+@import './styles/variables.css';
+@import './styles/global.css';
+@import './styles/dashboard.css';
+@import './styles/student.css';
+@import './styles/mentor.css';
+@import './styles/print.css';
